@@ -9,7 +9,7 @@ process SAMTOOLS_STATS {
   cpus 2
   memory '2 GB'
   time '1 h'
-  container 'biocontainers/samtools:1.22.1--h96c455f_0'
+  container 'quay.io/biocontainers/samtools:1.22.1--h96c455f_0'
   publishDir params.outdir, mode: 'copy', overwrite: true
 
   input:
